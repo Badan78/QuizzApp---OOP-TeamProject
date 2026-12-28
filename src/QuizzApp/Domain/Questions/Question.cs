@@ -1,6 +1,6 @@
 using QuizzApp.Domain.Attempts;
 
-namespace QuizzApp.Domain.Question;
+namespace QuizzApp.Domain.Questions;
 public abstract class Question
 {
     public Guid Id{get;}
